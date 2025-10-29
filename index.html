@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crescer com Conhecimento</title>
+
+  <!-- Fontes e ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo.svg" alt="Logo Crescer com Conhecimento" class="logo-img">
+        <span class="logo-text">Crescer<br><small>com conhecimento</small></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> Início</a></li>
+          <li class="has-submenu">
+            <button class="submenu-toggle" aria-expanded="false">Projetos ▾</button>
+            <ul class="submenu">
+              <li><a href="pages/projetos.html">Todos os projetos</a></li>
+              <li><a href="#impacto">Impacto</a></li>
+              <li><a href="#">Educação</a></li>
+            </ul>
+          </li>
+          <li><a href="pages/sobre.html"><i class="fa-solid fa-info-circle"></i> Sobre</a></li>
+          <li><a href="pages/cadastro.html"><i class="fa-solid fa-user-plus"></i> Cadastro</a></li>
+          <li><a href="#contato"><i class="fa-solid fa-envelope"></i> Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Bem-vindo ao Crescer com Conhecimento</h1>
+          <p>Acreditamos na força do conhecimento para transformar vidas. Trabalhamos com voluntários, escolas e parceiros locais para oferecer atividades continuadas e materiais educativos.</p>
+          <div class="hero-actions">
+            <a class="btn" href="pages/projetos.html">Ver projetos</a>
+            <a class="btn btn-outline" href="pages/sobre.html">Saiba mais</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/2148107434.jpg" alt="Banner Crescer com Conhecimento" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre (resumo) -->
+    <section id="sobre" class="container section">
+      <h2>Sobre o Projeto</h2>
+      <p>O projeto <strong>Crescer com Conhecimento</strong> é um projeto social e educacional que nasceu da vontade de transformar a realidade de crianças e adolescentes por meio da educação e da cultura. Desde 2020 atuamos com oficinas, doações e mentorias.</p>
+
+      <h3 class="opcoes-title">Opções</h3>
+      <div class="gallery">
+        <figure>
+          <img src="images/imagemM.pinci.jpg" alt="Principal: Espaço educacional" loading="lazy">
+          <figcaption>Nosso espaço de aprendizagem</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Impacto -->
+    <section id="impacto" class="container section">
+      <h2>Impacto do Projeto</h2>
+      <p>Desde a sua criação, o projeto já beneficiou centenas de crianças e envolveu muitos voluntários. Nossas ações melhoram rendimento escolar e fortalecem vínculos comunitários.</p>
+      <ul class="result-list">
+        <li>+500 crianças atendidas diretamente</li>
+        <li>+2.000 livros arrecadados e distribuídos</li>
+        <li>+50 oficinas e eventos realizados</li>
+      </ul>
+    </section>
+
+    <!-- Contato / CTA -->
+    <section id="contato" class="container section contato">
+      <h2>Fale Conosco</h2>
+      <p>contato@crescercomconhecimento.org • (00) 91234-5678</p>
+
+      <div class="socials">
+        <a class="social" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a class="social" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a class="social" href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+
+      <a href="pages/cadastro.html" class="btn">Quero participar</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Crescer com Conhecimento — Todos os direitos reservados</p>
+      <small>Desenvolvido por Equipe Crescer</small>
+    </div>
+  </footer>
+
+  <!-- Modal e Toast -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="Fechar">✕</button>
+      <h3>Título do modal</h3>
+      <p>Conteúdo do modal...</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <!-- JS -->
+  <script src="assets/js/menu.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

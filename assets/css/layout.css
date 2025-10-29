@@ -1,0 +1,54 @@
+@import 'variables.css';
+
+/* Reset */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font-family);background:var(--color-accent);color:var(--color-dark);line-height:1.5}
+
+/* Container */
+.container{max-width:var(--container-max);margin:0 auto;padding:0 var(--space-2)}
+
+/* Header */
+.site-header{background:var(--color-surface);border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:var(--space-2) 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.logo-img{height:48px;width:auto;border-radius:8px}
+.logo-text small{font-weight:300;font-size:12px}
+
+/* Hero grid (CSS Grid) */
+.hero{padding:var(--space-5) 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:var(--space-4)}
+.hero-media{position:relative;border-radius:12px;overflow:hidden}
+.hero-media img{display:block;width:100%;height:260px;object-fit:cover;box-shadow:var(--shadow-sm);transition:transform .5s ease}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.12),rgba(0,0,0,0.42));pointer-events:none}
+.hero-media img:hover{transform:scale(1.03)}
+
+/* Projects grid 12 col em container */
+.projects-grid{
+  display:grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+  margin-top:var(--space-3);
+}
+
+/* Exemplo de span: cada card ocupa 4 colunas em desktop */
+.project-card{ grid-column: span 4; }
+
+/* Grid responsivo para imagens */
+.grid-images{ display:grid; grid-template-columns: repeat(2,1fr); gap:var(--space-3); margin-top:var(--space-2) }
+
+/* Forms responsiveness */
+.form{max-width:900px}
+.form fieldset{border:0;padding:0;margin-bottom:var(--space-3)}
+.form input, .form textarea, .form select{width:100%;box-sizing:border-box}
+
+/* Footer */
+.site-footer{padding:var(--space-3) 0;background:transparent;border-top:1px solid #eee}
+
+/* Breakpoints (pelo menos 5) */
+@media (max-width: 1400px){ /* XL */ }
+@media (max-width: 1200px){ /* LG */ .project-card{ grid-column: span 6; } }
+@media (max-width: 992px){ /* MD */ .hero-grid{grid-template-columns:1fr} .projects-grid{grid-template-columns: repeat(6,1fr); } .project-card{ grid-column: span 6; } }
+@media (max-width: 768px){ /* SM */ .projects-grid{grid-template-columns: repeat(2,1fr);} .grid-images{grid-template-columns:1fr} .hero-media img{height:180px}}
+@media (max-width: 768px){ /* SM */ .projects-grid{grid-template-columns: repeat(2,1fr);} .grid-images{grid-template-columns:1fr} }
+@media (max-width: 576px){ /* XS */ .header-inner{padding:var(--space-2)} .menu-toggle{display:block} .nav { position: absolute; top: 76px; right: 0; width: 280px; } }

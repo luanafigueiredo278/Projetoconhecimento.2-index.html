@@ -1,0 +1,39 @@
+:root{
+  /* Paleta (mínimo 8 cores) */
+  --color-primary: #b30000;      /* vermelho principal */
+  --color-primary-700: #8a0000;
+  --color-primary-300: #e86b6b;
+  --color-secondary: #ffffff;    /* branco */
+  --color-surface: #ffffff;
+  --color-accent: #f6f6f6;       /* fundo suave */
+  --color-dark: #1e1e1e;
+  --color-muted: #6b6b6b;
+  --color-success: #2e8b57;
+  --color-warning: #ffb703;
+  --color-error: #e63946;
+
+  /* Tipografia (mínimo 5 tamanhos) */
+  --font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  --fs-xxl: 36px;
+  --fs-xl: 28px;
+  --fs-lg: 20px;
+  --fs-md: 16px;
+  --fs-sm: 14px;
+  --fs-xs: 12px;
+
+  /* Espaçamento modular */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  /* Grid */
+  --container-max: 1200px;
+
+  /* Radii e sombras */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --shadow-sm: 0 6px 18px rgba(0,0,0,0.08);
+}
